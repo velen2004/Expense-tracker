@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">SpendWise</div>
+        <div class="nav-links">
+            <a href="index.html">Tracker</a>
+            <a href="dashboard.html" class="active">Dashboard</a>
+        </div>
+    </nav>
+
+    <div class="container dashboard-container">
+        <h1>Spending Analytics</h1>
+        <div class="chart-box">
+            <canvas id="expenseChart"></canvas>
+        </div>
+        <div class="chart-box">
+            <canvas id="categoryChart"></canvas>
+        </div>
+    </div>
+
+    <script src="charts.js"></script>
+</body>
+</html>
